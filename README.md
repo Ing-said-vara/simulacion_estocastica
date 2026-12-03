@@ -1,7 +1,5 @@
 # Tarea 2: Simulación MCMC de tiempos de resolución de incidencias de soporte TI
 
-Notebook elaborado en Python / Google Colab para la asignatura **Simulación Estocástica**.
-
 ## Objetivo
 
 Estimar el tiempo promedio de resolución de una incidencia mediante el algoritmo Metropolis–Hastings, con cuatro cadenas MCMC, diagnóstico de convergencia y análisis de resultados.
